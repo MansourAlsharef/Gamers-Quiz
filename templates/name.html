@@ -1,0 +1,14 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="name-container">
+    <h1>Enter Your Name</h1>
+    <form method="POST" action="{{ url_for('name') }}" class="futuristic-form">
+        <label for="name">Enter your name:</label>
+        <input type="text" id="name" name="name" placeholder="Your Name" class="futuristic-input" required>
+        {% if error %}
+        <div class="error-message">{{ error }}</div>
+        {% endif %}
+        <button type="submit" class="futuristic-button">Start Quiz</button>
+    </form>
+</div>
+{% endblock %}

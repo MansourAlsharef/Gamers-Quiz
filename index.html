@@ -1,0 +1,21 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="hero">
+    <h1>Welcome To The Gamers Quiz</h1>
+    <p>Test your knowledge in Video games!</p>
+    <div class="cta-buttons">
+        <a href="{{ url_for('name') }}" class="cta-button">Start Quiz</a>
+    </div>
+</div>
+
+<div class="features">
+    <div class="feature-card">
+        <h2>🎮 Range of Gaming Questions</h2>
+        <p>Explore quizzes on Games, companies & Characters.</p>
+    </div>
+    <div class="feature-card">
+        <h2>⚡ Instant Results</h2>
+        <p>Get your score immediately after completing the quiz.</p>
+    </div>
+</div>
+{% endblock %}

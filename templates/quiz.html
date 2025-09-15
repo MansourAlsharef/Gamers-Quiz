@@ -1,0 +1,23 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="quiz-container">
+    <h1>Quiz Time!</h1>
+    <p>Test your Gaming knowledge and see how well you can score</p>
+    <form method="POST">
+        {% for q in questions %}
+        <div class="question-card">
+            <h2>{{ q.question }}</h2>
+            <div class="options">
+                {% for option in q.options %}
+                <label class="option">
+                    <input type="radio" name="{{ q.id }}" value="{{ option }}">
+                    <span class="option-text">{{ option }}</span>
+                </label>
+                {% endfor %}
+            </div>
+        </div>
+        {% endfor %}
+        <button type="submit" class="submit-button">Submit Quiz</button>
+    </form>
+</div>
+{% endblock %}
